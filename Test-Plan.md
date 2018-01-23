@@ -10,6 +10,7 @@ Feilmelding hvis det ikke er lagt ved bilde og/eller hvis det ikke er skrevet in
 
 ## Name List Activity
 **Se at listen har de korrekte navnene ved oppstart**
+
 Krav:
 * Det må være en liste som initialiserer appen ved oppstart
 
@@ -17,6 +18,7 @@ Forventet resultat:
 Listen inneholder alle navn som blir lastet inn automatisk.
 
 **Se at listen blir oppdatert hvis man legger inn en ny person**
+
 Krav:
 Personer blir lagt til hvis all info er korrekt
 
@@ -25,6 +27,7 @@ Den nye personen blir lagt til listen
 
 ## Image Gallery Activity
 **Se at galleriet har de korrekte bildene ved oppstart**
+
 Krav:
 * Det må være en liste som initialiserer appen ved oppstart
 
@@ -32,6 +35,7 @@ Forventet resultat:
 Listen inneholder alle bilder som blir lastet inn automatisk.
 
 **Se at galleriet blir oppdatert hvis man legger inn en ny person**
+
 Krav:
 * Personer blir lagt til hvis all info er korrekt
 
