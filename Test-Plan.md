@@ -40,9 +40,9 @@ Forventet resultat:
 ## Learning Mode
 **Se at score blir riktig**
 
-Krav:
+Krav (LearningModeActivity):
 * Riktig gjettet medfører 1 poeng og økning av antall besvarte spørsmål
 * Feil gjettet medfører ingen poeng men økning av antall besvarte spørsmål
 
-Forventet resultat:
+Forventet resultat (LearningModeActivity):
 * Poengene blir riktig beregnet
