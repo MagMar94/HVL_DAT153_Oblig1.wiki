@@ -33,8 +33,6 @@ Forventet resultat:
 
 Krav:
 * Knappene skal lede til aktiviteten som man forventer å komme til
-* Tilbakeknappen fører til hovedmenyen
 
 Forventet resultat:
 * Man kommer til riktig aktivitet
-* Tilbakeknappen fører til hovedmenyen
